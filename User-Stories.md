@@ -3,3 +3,23 @@
 > Written in the form: 
  > * User Story 
   >   * User Acceptance Test
+   >     * Task
+
+* As an user, I want to log in with my username and password into the system to get access to the public peer review.
+  * User-Acceptance Test: Given that I am logged out of the system and I am on the Sign-in page, when I enter my username and password and click the login button, then the system will log me into the system and will show the home page.
+    * Task: Create log in UI
+    * Task: Create way to log in  
+
+* As an user, I want to create an account for the system so that I will be able to gain access to the platform.
+  * User-Acceptance Test: Given that I do not have access to the system and an account created already, when I click on create an account and enter the required details then I will have an account created and will be able to log into the system.
+    * Task: Create a sign-up UI
+    * Task: Create way of doing so and linking to database
+
+* As an user, I want to be able to access the home page so that I will have options of what to do next in the platform.
+  * User-Acceptance Test: Given that I have access to the system, when I log into the system then I will be directed to the home page with the different options.
+
+* As an user, I want to be able to direct myself from the home page to the different parts of the platform so that I can use the platform.
+  * User-Acceptance Test: Given that I am logged into the system and on the home page, when I click on my desired option it will direct me to that page.
+
+* As an user,  I want to be able to rate a paper so that other users will know the quality of the paper.
+  * User-Acceptance Test: Given that I am on the home page, when I click on rate a paper then I will be able to see the names of the papers and will be able to type a rating out of 5 for the paper. 
