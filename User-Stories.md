@@ -2,4 +2,4 @@
 
 > Written in the form: 
  > * User Story 
-  >  * User Acceptance Test
+  >   * User Acceptance Test
