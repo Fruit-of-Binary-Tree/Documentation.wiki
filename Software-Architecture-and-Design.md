@@ -16,16 +16,6 @@ Testing method that is used it vertical integration testing, which focuses on te
 
 # **Viewpoints: 4+1 Architectural View Model**
 
-## **Development View**
-
-### **Description**
-
-This diagram describes the components used to make the systems functionality. The login component is an interface that will validate the user’s credentials and allow the user to login if successful. If the user has not registered to user the system, an interface is provided to register the user. Once login the user will be provided with an interface with the option of creating a new entry for a new paper, rate and comment on a paper, or to view a paper and the comments and rating. The create entry option has an interface that will allow the user to manually enter the name with the details of the paper. The view papers and feedback option will provide an interface for the user to view the ratings on that specific paper they chose. The logout option will navigate the user back to the login page.
-
-### **Diagram: Component Diagram**
-
-
-
 ## **Logic View**
 
 ### **Description**
@@ -35,6 +25,16 @@ In the state diagram, it will show the different actions the user will be able t
 ### **Diagram: State Diagram**
 
 ![State Diagram](https://user-images.githubusercontent.com/72755358/187082863-af999838-8d05-4645-9089-2fcdb10a5350.png)
+
+## **Development View**
+
+### **Description**
+
+This diagram describes the components used to make the systems functionality. The login component is an interface that will validate the user’s credentials and allow the user to login if successful. If the user has not registered to user the system, an interface is provided to register the user. Once login the user will be provided with an interface with the option of creating a new entry for a new paper, rate and comment on a paper, or to view a paper and the comments and rating. The create entry option has an interface that will allow the user to manually enter the name with the details of the paper. The view papers and feedback option will provide an interface for the user to view the ratings on that specific paper they chose. The logout option will navigate the user back to the login page.
+
+### **Diagram: Component Diagram**
+
+![component diagram](https://user-images.githubusercontent.com/72755358/187088858-e1e40847-ecaa-4687-9847-64926d9b42e0.png)
 
 ## **Process View**
 
