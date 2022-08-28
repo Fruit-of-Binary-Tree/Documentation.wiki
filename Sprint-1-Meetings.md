@@ -27,3 +27,49 @@ Abigail Naicker, Harshan Pillay, Que Sera Subramoney, Aashna Gaogle, Tamlin Love
  **Next Meeting:**
 
  18 August 2022, 12:00
+
+# **Sprint Meeting 1 Minutes**
+
+ **Date:** 18 August 2022
+
+ **Time:** 12:00
+
+ **Location:** In Person, On Campus
+
+ **In Attendance:**
+
+Abigail Naicker, Harshan Pillay, Que Sera Subramoney, Aashna Gaogle
+
+ **Agenda:**
+  * Do Research on which language and database to be used 
+  * Agreement of user stories and user-acceptance tests
+  * Have an idea of what you would like to do 
+
+ **Next Meeting:**
+  22 August 2022, 12:00
+
+# **Sprint Meeting 2 Minutes**
+
+ **Date:** 2 August 2022
+
+ **Time:** 12:00
+
+ **Location:** Online: Discord
+
+ **In Attendance:**
+
+Abigail Naicker, Harshan Pillay, Que Sera Subramoney, Aashna Gaogle
+
+ **Agenda:**
+  * Decided on react with javascript language
+  * Decided on firebase as a database
+  * Split on tasks:
+     * Que Sera: UI
+     * Harshan: Setting up CI
+     * Abigail: Database
+     * Aashna: Unit Tests
+  * Finalization of user stories
+  * Use of Orli
+
+ **Next Meeting:**
+  29 August 2022, 12:00
