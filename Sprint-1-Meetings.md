@@ -73,3 +73,45 @@ Abigail Naicker, Harshan Pillay, Que Sera Subramoney, Aashna Gaogle
 
  **Next Meeting:**
   29 August 2022, 12:00
+
+# **Sprint Review Meeting Minutes**
+
+ **Date:**  August 2022
+
+ **Time:** 10:00
+
+ **Location:** Online, Microsoft Team
+
+ **In Attendance:**
+
+Abigail Naicker, Harshan Pillay, Que Sera Subramoney, Aashna Gaogle, Tamlin Love (Client)
+
+ **Agenda:**
+
+# **Sprint Retrospective Meeting Minutes**
+
+ **Date:**  August 2022
+
+ **Time:** 10:00
+
+ **Location:** Online, Microsoft Team
+
+ **In Attendance:**
+
+Abigail Naicker, Harshan Pillay, Que Sera Subramoney, Aashna Gaogle
+
+ **Agenda:**
+
+# **Backlog Refinement Meeting Minutes**
+
+ **Date:**  August 2022
+
+ **Time:** 10:00
+
+ **Location:** Online, Microsoft Team
+
+ **In Attendance:**
+
+Abigail Naicker, Harshan Pillay, Que Sera Subramoney, Aashna Gaogle, Tamlin Love (Client)
+
+ **Agenda:**
