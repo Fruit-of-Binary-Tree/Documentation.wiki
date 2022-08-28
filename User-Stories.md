@@ -6,7 +6,7 @@
    >     * Task
 
 * As a user, I want to create an account for the system so that I will be able to gain access to the platform.
-  * User-Acceptance Test: Given that I do not have access to the system and an account created already, when I click on create an account and enter the required details then I will have an account created and will be able to log into the system.
+  * User-Acceptance Test: Given that I do not have access to the system and an account created already, when I click on create an account and enter the required details then I will have an account created and details will be in the database.
     * Task: Create a sign-up UI
     * Task: Create way of doing so and linking to database
 
