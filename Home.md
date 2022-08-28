@@ -1,5 +1,6 @@
 # **What is a public peer review?**
 
+A public peer review allows a user to rate different papers and as well view the ratings on papers as well as commenting and view comments. Users will be able to see all of these comments and ratings and use them to get idea of how popular the paper is.
 
 # **Team Members:**
 > Written in the form: Name Surname (Student Number) 
@@ -14,9 +15,11 @@
 
 # **How will we go about creating this system?**
  
+In creating the software system, react will be used as the framework which uses javascript and type-script language. React has fast rendering. It has one UI design and using a single code base has one user interface and can be used one both platforms which saves development time.
+
+GitHub will be used as the software configuration management software. The Kanboard on GitHub will be used as our scrum task board which shows our product backlog and the tasks and features to be completed.
 
 # **Type of architectural styles used:**
-
 
 _More information in Software Architecture and Design Page._
 
