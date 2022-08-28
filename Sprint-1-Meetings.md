@@ -50,7 +50,7 @@ Abigail Naicker, Harshan Pillay, Que Sera Subramoney, Aashna Gaogle
 
 # **Sprint Meeting 2 Minutes**
 
- **Date:** 2 August 2022
+ **Date:** 22 August 2022
 
  **Time:** 12:00
 
