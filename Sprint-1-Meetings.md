@@ -74,6 +74,25 @@ Abigail Naicker, Harshan Pillay, Que Sera Subramoney, Aashna Gaogle
  **Next Meeting:**
   29 August 2022, 12:00
 
+# **Sprint Meeting 3 Minutes**
+
+ **Date:** 31 August 2022
+
+ **Time:** 12:00
+
+ **Location:** In person, on campus
+
+ **In Attendance:**
+
+Abigail Naicker, Harshan Pillay, Que Sera Subramoney, Aashna Gaogle
+
+ **Agenda:**
+  * Checklist of everything to be done for end of sprint 1:
+
+
+ **Next Meeting:**
+  September 2022, 12:00
+
 # **Sprint Review Meeting Minutes**
 
  **Date:**  August 2022
