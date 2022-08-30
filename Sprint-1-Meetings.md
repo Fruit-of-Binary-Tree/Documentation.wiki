@@ -88,6 +88,21 @@ Abigail Naicker, Harshan Pillay, Que Sera Subramoney, Aashna Gaogle
 
  **Agenda:**
   * Checklist of everything to be done for end of sprint 1:
+    - [ ] All 5 type of meetings need to happen:
+      - [ ] Sprint Planning
+      - [ ] Daily Scrums: Orli and Whatsapp
+      - [ ] Sprint Review
+      - [ ] Sprint Retrospective
+      - [ ] Backlog Refinement
+    - [ ] Create Taiga/Trello to document user stories and tasks
+      - [ ] We using scrum task board on Github
+    - [ ] Github repo
+    - [ ] Continuous Integration tool (Travis CI)
+    - [ ] Code coverage tool (Coveralls)
+    - [ ] Few unit tests
+    - [ ] Some architectural diagrams 
+    - [ ] High-level diagram for architecture
+    - [ ] 4 user-stories implemented
 
 
  **Next Meeting:**
