@@ -14,6 +14,10 @@ A design pattern method to be used for the importing of questions will be the, T
 
 Testing method that is used it vertical integration testing, which focuses on testing the user stories. Vertical Integration Testing, tests all the components needed to realize a particular user story. Using the user-acceptance tests, written in a Given-When-then form.  
 
+# High-level architecture Diagram **(Need to update, not sure if right)**
+
+![high levek archi diagram](https://user-images.githubusercontent.com/72755358/187430934-fd6bb99a-6d67-46be-bc40-fbc547b6cf97.png)
+
 # **Viewpoints: 4+1 Architectural View Model**
 
 ## **Logic View**
