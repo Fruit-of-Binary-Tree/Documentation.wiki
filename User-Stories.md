@@ -6,7 +6,7 @@
    >     * Task
 
 * As a user, I want to create an account for the system so that I will be able to gain access to the platform.
-  * User-Acceptance Test: Given that I do not have access to the system and an account already created, when I click on sign up and enter the required details then I will have an account created and details will be in the database.
+  * User-Acceptance Test: Given that I do not have access to the system and an account already created, when I click on sign up and enter the required details then I will have an account created and details will be in the database and I will be able to log-in thereafter.
     * Task: Create a sign-up UI
     * Task: Create way of doing so and linking to database
 
@@ -16,7 +16,7 @@
     * Task: Create way to log in and link to database
 
 * As a user, I want to be able to log-in to the platform with my google (gmail) account so that it will make logging in easier as I would not have to create a whole new account. 
-   * User-Acceptance Test: Give that I have a google (gmail) account, when I click on sign in with google, then it will log me into the platform with that account and give me access to the platform. 
+   * User-Acceptance Test: Give that I have a google (gmail) account, when I click on google icon, then it will log me into the platform with that account I choose and give me access to the platform. 
      * Task: Connect google to database
 
 * As a user, I want to be able to access the home page so that I will have options of what to do next in the platform.
