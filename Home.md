@@ -17,6 +17,8 @@ A public peer review allows a user to rate different papers and as well view the
  
 In creating the software system, react will be used as the framework which uses javascript and type-script language. React has fast rendering. It has one UI design and using a single code base has one user interface and can be used one both platforms which saves development time.
 
+Codecov will be used for the code coverage part of the project and circle ci, will be used for the continuous integration.
+
 GitHub will be used as the software configuration management software. There will be use of Taiga for a kanboard and tasks. The Kanboard on GitHub will also be used as our scrum task board which shows our product backlog and the tasks and features to be completed. 
 
 # **Type of architectural styles used:**
