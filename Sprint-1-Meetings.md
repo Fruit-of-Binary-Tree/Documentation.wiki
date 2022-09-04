@@ -137,6 +137,7 @@ Abigail Naicker, Harshan Pillay, Que Sera Subramoney, Aashna Gaogle
     - [ ] Some architectural diagrams 
     - [ ] High-level diagram for architecture
     - [ ] 4 user-stories implemented
+    - [ ] Create release
 
 # **Sprint Review Meeting Minutes**
 
