@@ -108,9 +108,39 @@ Abigail Naicker, Harshan Pillay, Que Sera Subramoney, Aashna Gaogle
  **Next Meeting:**
   September 2022, 12:00
 
+# **Sprint Meeting 4 Minutes**
+
+ **Date:** 6 September 2022
+
+ **Time:** 18:00
+
+ **Location:** Online, Discord
+
+ **In Attendance:**
+
+Abigail Naicker, Harshan Pillay, Que Sera Subramoney, Aashna Gaogle
+
+ **Agenda:**
+  * Checklist of everything to be done for end of sprint 1:
+    - [ ] All 5 type of meetings need to happen:
+      - [ ] Sprint Planning
+      - [ ] Daily Scrums: Orli and Whatsapp
+      - [ ] Sprint Review
+      - [ ] Sprint Retrospective
+      - [ ] Backlog Refinement
+    - [ ] Create Taiga/Trello to document user stories and tasks
+      - [ ] We using scrum task board on Github
+    - [ ] Github repo
+    - [ ] Continuous Integration tool (Travis CI)
+    - [ ] Code coverage tool (Coveralls)
+    - [ ] Few unit tests
+    - [ ] Some architectural diagrams 
+    - [ ] High-level diagram for architecture
+    - [ ] 4 user-stories implemented
+
 # **Sprint Review Meeting Minutes**
 
- **Date:**  August 2022
+ **Date:**  6 September 2022
 
  **Time:** 10:00
 
@@ -138,14 +168,17 @@ Abigail Naicker, Harshan Pillay, Que Sera Subramoney, Aashna Gaogle
 
 # **Backlog Refinement Meeting Minutes**
 
- **Date:**  August 2022
+ **Date:** 6 September 2022
 
- **Time:** 10:00
+ **Time:** 12:00
 
- **Location:** Online, Microsoft Team
+ **Location:** In person, on campus
 
  **In Attendance:**
 
-Abigail Naicker, Harshan Pillay, Que Sera Subramoney, Aashna Gaogle, Tamlin Love (Client)
+Abigail Naicker, Harshan Pillay, Que Sera Subramoney, Aashna Gaogle
 
  **Agenda:**
+
+  * Refined the backlog
+  * Updated the scrum task board with new tasks for new features and new tasks for this sprint. 
