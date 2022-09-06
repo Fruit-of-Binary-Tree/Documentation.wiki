@@ -152,12 +152,17 @@ Abigail Naicker, Harshan Pillay, Que Sera Subramoney, Aashna Gaogle
 Abigail Naicker, Harshan Pillay, Que Sera Subramoney, Aashna Gaogle, Tamlin Love (Client)
 
  **Agenda:**
+  * Demonstrate current work done on system 
+  * Client happy with what has been done so far
+  * Showed product backlog with was has been done and what is left
+  * Recording:
+     * https://witscloud-my.sharepoint.com/:v:/g/personal/2350973_students_wits_ac_za/ERORKgTZ1AhCl-cWAk0pqDMBpJknqeOkPsQS58X780WQ8g
 
 # **Sprint Retrospective Meeting Minutes**
 
- **Date:**  August 2022
+ **Date:**  6 September 2022
 
- **Time:** 10:00
+ **Time:** 10:30
 
  **Location:** Online, Microsoft Team
 
@@ -166,6 +171,11 @@ Abigail Naicker, Harshan Pillay, Que Sera Subramoney, Aashna Gaogle, Tamlin Love
 Abigail Naicker, Harshan Pillay, Que Sera Subramoney, Aashna Gaogle
 
  **Agenda:**
+   * Improve on:
+      * Getting things started up faster
+      * Use issues more often on github
+      * Merging
+      * Update scrum task board on github more often when a feature has been done
 
 # **Backlog Refinement Meeting Minutes**
 
