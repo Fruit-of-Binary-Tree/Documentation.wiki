@@ -162,9 +162,9 @@ Abigail Naicker, Harshan Pillay, Que Sera Subramoney, Aashna Gaogle, Tamlin Love
 
  **Date:**  6 September 2022
 
- **Time:** 10:30
+ **Time:** 12:00
 
- **Location:** Online, Microsoft Team
+ **Location:** In person, On campus
 
  **In Attendance:**
 
