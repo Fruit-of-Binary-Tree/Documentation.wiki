@@ -25,6 +25,3 @@
 
 * As a user, I want to be able to direct myself from the home page to the different parts of the platform so that I can use the platform.
   * User-Acceptance Test: Given that I am logged into the system and on the home page, when I click on my desired option it will direct me to that page.
-
-* As a user,  I want to be able to rate a paper so that other users will know the quality of the paper.
-  * User-Acceptance Test: Given that I am on the home page, when I click on rate a paper then I will be able to see the names of the papers and will be able to type a rating out of 5 for the paper. 
