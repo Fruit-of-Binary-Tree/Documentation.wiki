@@ -132,12 +132,12 @@ Abigail Naicker, Harshan Pillay, Que Sera Subramoney, Aashna Gaogle
       - [x] We using scrum task board on Github
     - [x] Github repo
     - [x] Continuous Integration tool (Travis CI)
-    - [ ] Code coverage tool (Coveralls)
-    - [ ] Few unit tests
+    - [x] Code coverage tool (Coveralls)
+    - [x] Few unit tests
     - [x] Some architectural diagrams 
     - [x] High-level diagram for architecture
     - [x] 4 user-stories implemented
-    - [ ] Create release
+    - [x] Create release
 
 # **Sprint Review Meeting Minutes**
 
