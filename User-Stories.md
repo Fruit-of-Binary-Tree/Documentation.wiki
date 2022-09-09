@@ -23,5 +23,21 @@
   * User-Acceptance Test: Given that I have access to the system, when I log into the system then I will be directed to the home page with the different options.
     * Task: Create UI home page
 
-* As a user, I want to be able to direct myself from the home page to the different parts of the platform so that I can use the platform.
-  * User-Acceptance Test: Given that I am logged into the system and on the home page, when I click on my desired option it will direct me to that page.
+# Sprint 2 User Stories 
+
+> Written in the form: 
+ > * User Story 
+  >   * User Acceptance Test
+   >     * Task
+
+* As a user, I want to be able to add a new entry to the system so that others may view the paper and comment on it.
+  * User-Acceptance Test: Given that I am logged into the system, when I type all the necessary details asked about the paper and click add then my paper will be added to the system and I will be able to search for it. 
+
+* As a user, I want to be able to search for a paper in the system so that I do not waste time going through every single paper in the system looking for the one I am interested in.
+  * User-Acceptance Test: Given that I am logged into the system and there is already papers added to the system, when I type for a specific category (tag which paper created under in) then all the papers related to that category will pop up.
+
+* As a user, I want to be able to validate that my passwords match when creating an account so that I will know whether my account was created and correct details were given.
+  * User-Acceptance Test: Given that I have not already created an account, when I sign up on the sign up page and enter my passwords and if my passwords do not match then I will create a notification pop up that my account was not created because my passwords do not match.
+
+* As a user, I want to be able view the paper details of a specific paper so that I can rate and comment on the paper in my opinion in the future.
+  * User-Acceptance Test: Given that I am logged into the system and on the home page, when I click on a specific paper after finding it then I will be able to see all the details of the paper (author, date added and created, link to where you can find it). 
