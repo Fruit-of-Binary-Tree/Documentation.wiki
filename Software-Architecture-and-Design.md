@@ -16,7 +16,7 @@ Testing method that is used it vertical integration testing, which focuses on te
 
 # High-level architecture Diagram
 
-![high levek archi diagram](https://user-images.githubusercontent.com/72755358/187430934-fd6bb99a-6d67-46be-bc40-fbc547b6cf97.png)
+![high levek archi diagram](https://user-images.githubusercontent.com/72755358/189609066-272002b4-cb69-4dbc-8949-5b14d376cfe2.png)
 
 # **Viewpoints: 4+1 Architectural View Model**
 
