@@ -28,7 +28,7 @@ In the state diagram, it will show the different actions the user will be able t
 
 ### **Diagram: State Diagram**
 
-![State Diagram](https://user-images.githubusercontent.com/72755358/187082863-af999838-8d05-4645-9089-2fcdb10a5350.png)
+![State Diagram](https://user-images.githubusercontent.com/72755358/189608629-6a75fb33-f9f0-41cf-9674-ae956ea08a5c.png)
 
 ## **Development View**
 
@@ -38,7 +38,7 @@ This diagram describes the components used to make the systems functionality. Th
 
 ### **Diagram: Component Diagram**
 
-![component diagram](https://user-images.githubusercontent.com/72755358/187088858-e1e40847-ecaa-4687-9847-64926d9b42e0.png)
+![component diagram](https://user-images.githubusercontent.com/72755358/189608516-47c27ca9-36bd-4f6e-933c-3e72fd83f4fa.png)
 
 ## **Process View**
 
@@ -48,7 +48,7 @@ This activity diagram illustrates the basic interaction of the user with the sys
 
 ### **Diagram: Activity Diagram**
 
-![Activity Diagram](https://user-images.githubusercontent.com/72755358/187082875-43c89745-2f3c-4b81-87c8-5be514d87546.png)
+![Activity Diagram](https://user-images.githubusercontent.com/72755358/189608449-b700f361-6eae-4f11-9322-b1a5ccf5f176.png)
 
 ## **Physical View**
 
@@ -57,7 +57,7 @@ This deployment diagram illustrates the hardware and software components of the 
 
 ### **Diagram: Deployment Diagram**
 
-![Deployment Diagram](https://user-images.githubusercontent.com/72755358/187082890-7519194f-a137-4831-af28-20eafc690ba5.png)
+![Deployment Diagram](https://user-images.githubusercontent.com/72755358/189608572-da29cc51-3f61-4c8f-970d-9bf212d8e937.png)
 
 ## **Scenarios**
 
@@ -67,4 +67,4 @@ The scenarios view, also known as use-case view, will show the interaction betwe
 
 ### **Diagram: Use-Case Diagram**
 
-![Use-Case Diagram](https://user-images.githubusercontent.com/72755358/187082897-8507f21e-4ef4-4e65-8664-c935391af23e.png)
+![Use-Case Diagram](https://user-images.githubusercontent.com/72755358/189608671-a24c1504-3403-478d-8540-253be0ec0b6c.png)
