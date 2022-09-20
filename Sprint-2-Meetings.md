@@ -134,7 +134,7 @@ Abigail Naicker, Harshan Pillay, Que Sera Subramoney, Aashna Gaogle, Tamlin Love
   * Client happy with what has been done so far
   * Showed product backlog with was has been done and what is left
   * Recording:
-     * 
+     * https://witscloud-my.sharepoint.com/:v:/g/personal/2350973_students_wits_ac_za/EXJ8LYY4onxFgGyMFVcqWZoBQlpDopk4zCtE06dgYxawqQ
 
 # **Sprint Retrospective Meeting Minutes**
 
