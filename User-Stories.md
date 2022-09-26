@@ -31,16 +31,18 @@
    >     * Task
 
 * As a user, I want to be able to add a new entry to the system so that others may view the paper and comment on it.
-  * User-Acceptance Test: Given that I am logged into the system, when I type all the necessary details asked about the paper and click add then my paper will be added to the system. 
+  * User-Acceptance Test: Given that I am logged into the system, when I type all the necessary details asked about the paper and click add then my paper will be added to the system and a message will show of successfully adding it.
+    * Task: Create UI for create post
+    * Task: Connect with firestore database
 
 * As a user, I want to be able to view a list of all the papers in the system so that I know which papers are in the system and if I may want to add a new one.
-  * User-Acceptance Test: Given that I am logged into the system, and there is already papers added to the system, when I am directed onto the home page, then I will see the title of the papers with the author name and a link listed one after the other. 
+  * User-Acceptance Test: Given that I am logged into the system, and there is already papers added to the system, when I am directed onto the home page, then I will see the title of the papers with the author name and a url of each paper.
+    * Task: Bring info from database to display in system 
 
 * As a user, I want to be able to refresh the list of papers in the system, so that if any papers were added into the system I will get an update on the new papers added.
   * User-Acceptance Test: Given that I am logged into the system and I created a new entry for a new paper when I click on the refresh button it will give me an update for the updated list.
+    Task: Create refresh button with onClick
 
-* As a user, I want to be able to get the link of the paper pdf file so that I will be able to access it from the internet and read and make use of it.
-  * User-Acceptance Test: Given that I am logged into the system and there is already papers added to the system, when I see a paper under the list of papers and copy a url of a specific paper and paste it into google, it will take me to that specific paper where I can read it.
-
-* As a user, I want to be able to search for a paper in the system so that I do not waste time going through every single paper in the system looking for the one I am interested in.
-  * User-Acceptance Test: Given that I am logged into the system and there is already papers added to the system, when I type the name then all the papers related will pop up.
+* As a user, I want to be able to get the url of the paper pdf file so that I will be able to access it from the internet and read and make use of it.
+  * User-Acceptance Test: Given that I am logged into the system and there is already papers added to the system, when I see a paper under the list of papers and copy the url of a specific paper and paste it into google, it will take me to that specific paper where I can read it.
+   Task: Make sure url is showing and working
