@@ -100,21 +100,21 @@ Abigail Naicker, Harshan Pillay, Que Sera Subramoney, Aashna Gaogle
 
  **Agenda:**
   * Checklist of everything to be done for end of sprint 2:
-    - [ ] All 5 type of meetings need to happen:
+    - [x] All 5 type of meetings need to happen:
       - [x] Sprint Planning
       - [x] Daily Scrums: Orli and Whatsapp
-      - [ ] Sprint Review (happen tomorrow 20th September)
-      - [ ] Sprint Retrospective (happen tomorrow 20th September)
-      - [ ] Backlog Refinement (happen tomorrow 20th September)
+      - [x] Sprint Review (happen tomorrow 20th September)
+      - [x] Sprint Retrospective (happen tomorrow 20th September)
+      - [x] Backlog Refinement (happen tomorrow 20th September)
     - [x] Create Taiga/Trello to document user stories and tasks
       - [x] We using scrum task board on Github
     - [x] Github repo
     - [x] Continuous Integration tool (Travis CI)
     - [ ] Code coverage tool (Coveralls) (50% atleast)
     - [ ] Few unit tests
-    - [x] Some architectural diagrams 
+    - [x] All architectural diagrams 
     - [x] High-level diagram for architecture
-    - [ ] 4 user-stories implemented
+    - [x] 4 user-stories implemented
     - [x] Create release
 
 # **Sprint Review Meeting Minutes**
