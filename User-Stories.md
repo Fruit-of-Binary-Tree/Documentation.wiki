@@ -41,8 +41,16 @@
 
 * As a user, I want to be able to refresh the list of papers in the system, so that if any papers were added into the system I will get an update on the new papers added.
   * User-Acceptance Test: Given that I am logged into the system and I created a new entry for a new paper when I click on the refresh button it will give me an update for the updated list.
-    Task: Create refresh button with onClick
+    * Task: Create refresh button with onClick
 
 * As a user, I want to be able to get the url of the paper pdf file so that I will be able to access it from the internet and read and make use of it.
   * User-Acceptance Test: Given that I am logged into the system and there is already papers added to the system, when I see a paper under the list of papers and copy the url of a specific paper and paste it into google, it will take me to that specific paper where I can read it.
-   Task: Make sure url is showing and working
+    * Task: Make sure url is showing and working
+
+
+# Sprint 3 User Stories 
+
+> Written in the form: 
+ > * User Story 
+  >   * User Acceptance Test
+   >     * Task
