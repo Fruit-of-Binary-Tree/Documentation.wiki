@@ -30,7 +30,7 @@
   >   * User Acceptance Test
    >     * Task
 
-* As a user, I want to be able to add a new entry to the system so that others may view the paper and comment on it.
+* As a user, I want to be able to add a new entry to the system so that others may view the list of papers.
   * User-Acceptance Test: Given that I am logged into the system, when I type all the necessary details asked about the paper and click add then my paper will be added to the system and a message will show of successfully adding it.
     * Task: Create UI for create post
     * Task: Connect with firestore database
