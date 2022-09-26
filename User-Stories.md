@@ -59,7 +59,7 @@
   * User-Acceptance Test: Given that I am logged into the system and there is papers already added to the system, when I start typing in the search bar for the paper that I am looking for based on tags, it will show me all the papers with that specific tag only.
 
 * As a user, I want to be able to rate a paper based on certain categories so that other users will be able to see how useful this paper is with respect to that category.
- * User-Acceptance Test: Given that I am logged into the system, when I click on a paper then I will be able to rate that paper under the specific category out of a score of 5.
+  * User-Acceptance Test: Given that I am logged into the system, when I click on a paper then I will be able to rate that paper under the specific category out of a score of 5.
 
 * As a user, I want to be able to comment on a paper so that other users will be able to see my review and opinion on the paper.
   * User-Acceptance Test: Given that I am logged into the system, when I click on a paper then I will be able to comment on the paper underneath.
