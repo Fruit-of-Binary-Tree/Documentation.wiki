@@ -24,11 +24,15 @@ Testing method that is used it vertical integration testing, which focuses on te
 
 ### **Description**
 The logic view is concerned with the functionality provided to the users. It will focus on decomposing of the system into a set of objects and classes. 
-In the state diagram, it will show the different actions the user will be able to take and what the action does.
+In the state diagram, it will show the different actions the user will be able to take and what the action does. In the class diagram, it shows the static views of the classes in the system.
 
 ### **Diagram: State Diagram**
 
 ![State Diagram](https://user-images.githubusercontent.com/72755358/193289221-f3d5ecdb-a43b-4ea5-962f-32d0461bbd29.png)
+
+### **Diagram: Class Diagram**
+
+![Class Diagram](https://user-images.githubusercontent.com/72755358/193343490-8203e4e4-329f-4835-bd86-14ef9cdc4c50.png)
 
 ## **Development View**
 
@@ -44,11 +48,15 @@ This diagram describes the components used to make the systems functionality. Th
 
 ### **Description**
 
-This activity diagram illustrates the basic interaction of the user with the system. Users will be given valid credentials with which they are expected to use to access the system by the system administrator. Only authorised users will be able to access the system. Upon login the user will be directed to the home page. From here they can navigate to Create New Entry or Rate Paper, they can also log out from the main menu. Create new entry allows the user to create a new entry for a paper. Rate and comment paper will allow a user to select a paper and rate that specific paper based on different categories. The user can then select to view a paper with its ratings and get an idea of what the quality of it is.
+This activity diagram illustrates the basic interaction of the user with the system. Users will be given valid credentials with which they are expected to use to access the system by the system administrator. Only authorised users will be able to access the system. Upon login the user will be directed to the home page. From here they can navigate to Create New Entry or Rate Paper, they can also log out from the main menu. Create new entry allows the user to create a new entry for a paper. Rate and comment paper will allow a user to select a paper and rate that specific paper based on different categories. The user can then select to view a paper with its ratings and get an idea of what the quality of it is. In the sequence diagram, it represents how the objects in the system interact overtime.
 
 ### **Diagram: Activity Diagram**
 
 ![Activity Diagram](https://user-images.githubusercontent.com/72755358/193289367-079f44a7-2890-49f7-8359-0b817c5455cb.png)
+
+### **Diagram: Sequence Diagram**
+
+![Sequence Diagram](https://user-images.githubusercontent.com/72755358/193343603-50b0fb99-55d0-4e09-adaa-0eaaf32ec8fa.png)
 
 ## **Physical View**
 
