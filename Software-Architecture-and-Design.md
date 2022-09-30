@@ -16,7 +16,7 @@ Testing method that is used it vertical integration testing, which focuses on te
 
 # High-level architecture Diagram
 
-![high levek archi diagram](https://user-images.githubusercontent.com/72755358/189609066-272002b4-cb69-4dbc-8949-5b14d376cfe2.png)
+![high level archi diagram](https://user-images.githubusercontent.com/72755358/193289167-f43afbd6-f45c-43e2-9c2a-69547a5dad36.png)
 
 # **Viewpoints: 4+1 Architectural View Model**
 
@@ -28,7 +28,7 @@ In the state diagram, it will show the different actions the user will be able t
 
 ### **Diagram: State Diagram**
 
-![State Diagram](https://user-images.githubusercontent.com/72755358/189608629-6a75fb33-f9f0-41cf-9674-ae956ea08a5c.png)
+![State Diagram](https://user-images.githubusercontent.com/72755358/193289221-f3d5ecdb-a43b-4ea5-962f-32d0461bbd29.png)
 
 ## **Development View**
 
@@ -38,7 +38,7 @@ This diagram describes the components used to make the systems functionality. Th
 
 ### **Diagram: Component Diagram**
 
-![component diagram](https://user-images.githubusercontent.com/72755358/189608516-47c27ca9-36bd-4f6e-933c-3e72fd83f4fa.png)
+![component diagram](https://user-images.githubusercontent.com/72755358/193289302-59d61df1-67da-41e5-8fd9-e658ed1ffe01.png)
 
 ## **Process View**
 
@@ -48,7 +48,7 @@ This activity diagram illustrates the basic interaction of the user with the sys
 
 ### **Diagram: Activity Diagram**
 
-![Activity Diagram](https://user-images.githubusercontent.com/72755358/189608449-b700f361-6eae-4f11-9322-b1a5ccf5f176.png)
+![Activity Diagram](https://user-images.githubusercontent.com/72755358/193289367-079f44a7-2890-49f7-8359-0b817c5455cb.png)
 
 ## **Physical View**
 
@@ -57,7 +57,7 @@ This deployment diagram illustrates the hardware and software components of the 
 
 ### **Diagram: Deployment Diagram**
 
-![Deployment Diagram](https://user-images.githubusercontent.com/72755358/189608572-da29cc51-3f61-4c8f-970d-9bf212d8e937.png)
+![Deployment Diagram](https://user-images.githubusercontent.com/72755358/193289440-71dd89b6-863a-4462-b996-5f0dd4041639.png)
 
 ## **Scenarios**
 
@@ -67,4 +67,4 @@ The scenarios view, also known as use-case view, will show the interaction betwe
 
 ### **Diagram: Use-Case Diagram**
 
-![Use-Case Diagram](https://user-images.githubusercontent.com/72755358/189608671-a24c1504-3403-478d-8540-253be0ec0b6c.png)
+![Use-Case Diagram](https://user-images.githubusercontent.com/72755358/193290598-d2e65a64-5b25-4e4f-b893-1228f2fd9191.png)
