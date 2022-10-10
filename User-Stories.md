@@ -56,13 +56,13 @@
    >     * Task
 
 * As a user, I want to be able to search for a paper so that I will not waste time looking through every paper for the one that I am interested in
-  * User-Acceptance Test: Given that I am logged into the system and there is papers already added to the system, when I start typing in the search bar for the paper that I am looking for based on tags, then it will show me all the papers with that specific tag only.
+  * User-Acceptance Test: Given that I am logged into the system and there is papers already added to the system, when I start typing in the search bar for the paper that I am looking for based on the authors name, then it will show me all the papers with that specific author only.
 
 * As a user, I want to be able to rate a paper based on certain categories so that other users will be able to see how useful this paper is with respect to that category.
-  * User-Acceptance Test: Given that I am logged into the system, when I click on a paper then I will be able to rate that paper under the specific category out of a score of 5.
+  * User-Acceptance Test: Given that I am logged into the system, when I am on the home page with all the listed papers then I will be able to rate that paper under the specific category out of a score of 5 by clicking on the specific star rating.
 
 * As a user, I want to be able to comment on a paper so that other users will be able to see my review and opinion on the paper.
-  * User-Acceptance Test: Given that I am logged into the system, when I click on a paper then I will be able to comment on the paper underneath.
+  * User-Acceptance Test: Given that I am logged into the system, when I am on the home page with all the listed papers then I will be able to comment on the paper underneath and post the comment and the comment will be displayed.
 
-* As a user, I want to be to do a google scholar search on the system so that I will be able to see for different papers that are listed within the google scholar.
-  * User-Acceptance Test:Given that I am logged into the system, when I search a certain author in the google scholar bar, then the results will come up of the search.
+* As a user, I want to be to do a google scholar search on the system so that I will be able to search for different papers that are listed within the google scholar.
+  * User-Acceptance Test: Given that I am logged into the system, when I search a certain author in the google scholar bar, then the results will come up of the search.
