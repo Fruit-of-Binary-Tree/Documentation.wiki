@@ -87,7 +87,7 @@ Abigail Naicker, Harshan Pillay, Que Sera Subramoney, Aashna Gaogle
 
 # **Sprint Meeting 4 Minutes**
 
- **Date:** 10 October2022
+ **Date:** 10 October 2022
 
  **Time:** 18:00
 
@@ -100,21 +100,21 @@ Abigail Naicker, Harshan Pillay, Que Sera Subramoney, Aashna Gaogle
  **Agenda:**
   * Checklist of everything to be done for end of sprint 2:
     - [ ] All 5 type of meetings need to happen:
-      - [ ] Sprint Planning
-      - [ ] Daily Scrums: Orli and Whatsapp
-      - [ ] Sprint Review 
-      - [ ] Sprint Retrospective 
-      - [ ] Backlog Refinement 
-    - [ ] Create Taiga/Trello to document user stories and tasks
-      - [ ] We using scrum task board on Github
-    - [ ] Github repo
+      - [x] Sprint Planning
+      - [x] Daily Scrums: Orli and Whatsapp
+      - [ ] Sprint Review (Tomorrow)
+      - [ ] Sprint Retrospective (Tomorrow)
+      - [ ] Backlog Refinement (Tomorrow)
+    - [x] Update Taiga/Trello to document user stories and tasks
+      - [x] We using scrum task board on Github
+    - [x] Github repo
     - [ ] Continuous Integration tool (Travis CI)
     - [ ] Code coverage tool (Coveralls) (80% atleast)
-    - [ ] Few unit tests
-    - [ ] All architectural diagrams 
-    - [ ] High-level diagram for architecture
-    - [ ] 4 user-stories implemented
-    - [ ] Create release
+    - [ ] Few unit tests (TEST FOR EACH USER STORY)
+    - [x] All architectural diagrams 
+    - [x] High-level diagram for architecture
+    - [x] 4 user-stories implemented
+    - [ ] Create release (will do tomorrow)
 
 # **Sprint Review Meeting Minutes**
 
