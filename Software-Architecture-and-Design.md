@@ -16,7 +16,7 @@ Testing method that is used it vertical integration testing, which focuses on te
 
 # High-level architecture Diagram
 
-![high level archi diagram](https://user-images.githubusercontent.com/72755358/193289167-f43afbd6-f45c-43e2-9c2a-69547a5dad36.png)
+![high level archi diagram](https://user-images.githubusercontent.com/72755358/196419388-65bc173f-e28f-461d-a3d3-f092f0047fdf.png)
 
 # **Viewpoints: 4+1 Architectural View Model**
 
@@ -28,11 +28,11 @@ In the state diagram, it will show the different actions the user will be able t
 
 ### **Diagram: State Diagram**
 
-![State Diagram](https://user-images.githubusercontent.com/72755358/193289221-f3d5ecdb-a43b-4ea5-962f-32d0461bbd29.png)
+![State Diagram](https://user-images.githubusercontent.com/72755358/196419432-e04a6ec0-0b50-4903-995b-72213f88593e.png)
 
 ### **Diagram: Class Diagram**
 
-![Class Diagram](https://user-images.githubusercontent.com/72755358/193343490-8203e4e4-329f-4835-bd86-14ef9cdc4c50.png)
+![Class Diagram](https://user-images.githubusercontent.com/72755358/196419477-dbf393b2-f137-41e1-a2dd-f11a904e71a4.png)
 
 ## **Development View**
 
@@ -42,7 +42,7 @@ This diagram describes the components used to make the systems functionality. Th
 
 ### **Diagram: Component Diagram**
 
-![component diagram](https://user-images.githubusercontent.com/72755358/193289302-59d61df1-67da-41e5-8fd9-e658ed1ffe01.png)
+![component diagram](https://user-images.githubusercontent.com/72755358/196419521-8d645a9d-4d64-440e-8271-6da6d41afbe3.png)
 
 ## **Process View**
 
@@ -52,11 +52,11 @@ This activity diagram illustrates the basic interaction of the user with the sys
 
 ### **Diagram: Activity Diagram**
 
-![Activity Diagram](https://user-images.githubusercontent.com/72755358/193289367-079f44a7-2890-49f7-8359-0b817c5455cb.png)
+![Activity Diagram](https://user-images.githubusercontent.com/72755358/196419572-15b40f09-da4e-4f09-b673-07c6e10fb8d1.png)
 
 ### **Diagram: Sequence Diagram**
 
-![Sequence Diagram](https://user-images.githubusercontent.com/72755358/193343603-50b0fb99-55d0-4e09-adaa-0eaaf32ec8fa.png)
+![Sequence Diagram](https://user-images.githubusercontent.com/72755358/196419613-ad6a2505-1036-4d5e-b2bf-37423a7dd0c7.png)
 
 ## **Physical View**
 
@@ -65,7 +65,7 @@ This deployment diagram illustrates the hardware and software components of the 
 
 ### **Diagram: Deployment Diagram**
 
-![Deployment Diagram](https://user-images.githubusercontent.com/72755358/193289440-71dd89b6-863a-4462-b996-5f0dd4041639.png)
+![Deployment Diagram](https://user-images.githubusercontent.com/72755358/196419658-960b43a7-0482-4f3c-bd98-f4d43b3cb178.png)
 
 ## **Scenarios**
 
@@ -75,4 +75,4 @@ The scenarios view, also known as use-case view, will show the interaction betwe
 
 ### **Diagram: Use-Case Diagram**
 
-![Use-Case Diagram](https://user-images.githubusercontent.com/72755358/193290598-d2e65a64-5b25-4e4f-b893-1228f2fd9191.png)
+![Use-Case Diagram](https://user-images.githubusercontent.com/72755358/196419708-ccac507a-125d-4bc8-a29b-c92dc2c37cc8.png)
