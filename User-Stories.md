@@ -73,3 +73,14 @@
 * As a user, I want to be to do a google scholar search on the system so that I will be able to search for different papers that are listed within the google scholar.
   * User-Acceptance Test: Given that I am logged into the system, when I search a certain author in the google scholar bar, then the results will come up of the search.
     * Task: Get results from Search API to be displayed in the system
+
+# Sprint 4 User Stories 
+
+> Written in the form: 
+ > * User Story 
+  >   * User Acceptance Test
+   >     * Task
+
+* As a user, I want to be to like a post based on a certain category so that it will add my like to the post and give an overall average liking of the whole post so that other users will have the knowledge of how popular and useful the post is based on the category.
+  * User-Acceptance Test: Given that I am logged into the system, when I am on the home page and see all the posts, then I will be able to click on the heart icon to like a post and it will display the updated average liking.
+    * Task: Update liking so that it gets stored to the database and calculates and displays the average
