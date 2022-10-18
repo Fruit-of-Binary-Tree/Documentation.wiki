@@ -84,3 +84,11 @@
 * As a user, I want to be to like a post based on a certain category so that it will add my like to the post and give an overall average liking of the whole post so that other users will have the knowledge of how popular and useful the post is based on the category.
   * User-Acceptance Test: Given that I am logged into the system, when I am on the home page and see all the posts, then I will be able to click on the heart icon to like a post and it will display the updated average liking.
     * Task: Update liking so that it gets stored to the database and calculates and displays the average
+
+* As a user, I want to be to get the bibtex of the specific post so that it will give me an overview of the references of the paper. 
+  * User-Acceptance Test: Given that I am logged into the system, when I am on the home page and see all the posts, then I will be able to click a button for the Bibtex to be generated and displayed for a specific post.
+    * Task: Import Bibtex from Google scholar
+
+* As a user, I want to be to comment on a post and if that comment is in the google scholar page then the comment will as well be added to the google scholar page so that I do not waste time going and comment in both places.
+  * User-Acceptance Test: Given that I am logged into the system, when I am on the home page and comment on a post, if the post is in the google scholar then the comment will as well be added to the google scholar page.
+    * Task: Link commenting of firebase database to google scholar database
