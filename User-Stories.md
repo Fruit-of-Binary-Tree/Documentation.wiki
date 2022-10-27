@@ -85,7 +85,7 @@
   * User-Acceptance Test: Given that I am logged into the system, when I am on the home page and see all the posts, then I will be able to click on the heart icon to like a post and it will display the updated average liking.
     * Task: Update liking so that it gets stored to the database and calculates and displays the average
 
-* As a user, I want to be to get the bibtex of the specific post so that it will give me an overview of the references of the paper. 
+* As a user, I want to be to get the bibtex of the post so that it will give me an overview of the references of the paper. 
   * User-Acceptance Test: Given that I am logged into the system, when I am on the home page and see all the posts, then I will be able to click a button for the Bibtex to be generated and displayed for a specific post.
     * Task: Import Bibtex from Google scholar
 
