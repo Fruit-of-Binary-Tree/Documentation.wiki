@@ -56,7 +56,7 @@ This activity diagram illustrates the basic interaction of the user with the sys
 
 ### **Diagram: Sequence Diagram**
 
-![Sequence Diagram](https://user-images.githubusercontent.com/72755358/196419613-ad6a2505-1036-4d5e-b2bf-37423a7dd0c7.png)
+![Sequence Diagram](https://user-images.githubusercontent.com/72755358/198573515-6912e95c-1d9b-4366-bfe7-1cf24331c682.png)
 
 ## **Physical View**
 
