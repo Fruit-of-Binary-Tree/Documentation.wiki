@@ -89,9 +89,9 @@
   * User-Acceptance Test: Given that I am logged into the system, when I am on the home page and see all the posts, then I will be able to click a button for the Bibtex to be generated and displayed for a specific post.
     * Task: Import Bibtex from Google scholar
 
-* As a user, I want to be to comment on a post and if that comment is in the google scholar page then the comment will as well be added to the google scholar page so that I do not waste time going and comment in both places.
-  * User-Acceptance Test: Given that I am logged into the system, when I am on the home page and comment on a post, if the post is in the google scholar then the comment will as well be added to the google scholar page.
-    * Task: Link commenting of firebase database to google scholar database
+* As a user, I want to access google scholar results on the system and be able to comment on them so that it will give other users my opinion on how useful the paper it is
+  * User-Acceptance Test: Given that I am logged into the system, when I am on the home page and click on the 'access google scholar' button, then I will be able to comment on a post. 
+    * Task: Link the comments to a google scholar
 
 * As a user, I want to be able to upload a pdf for a post so that when someone is reviewing a post they will have the pdf already and need not go retrieve it with the url.
   * User-Acceptance Test: Given that I am logged into the system, when I am on the home page, then I will be able to upload a pdf with the upload button and it will display in the home page. 
