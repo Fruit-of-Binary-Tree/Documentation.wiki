@@ -93,10 +93,6 @@
   * User-Acceptance Test: Given that I am logged into the system, when I am on the home page and click on the 'access google scholar' button, then I will be able to comment on a post. 
     * Task: Link the comments to a google scholar
 
-* As a user, I want to be able to upload a pdf for a post so that when someone is reviewing a post they will have the pdf already and need not go retrieve it with the url.
-  * User-Acceptance Test: Given that I am logged into the system, when I am on the home page, then I will be able to upload a pdf with the upload button and it will display in the home page. 
-    * Task: Figure out how to put files into firebase storage and retrieve them.
-
 * As a user, I want to be able to delete a post so that when the post is not useful anymore, then a user would be able to delete it.
   * User-Acceptance Test: Given that I am logged into the system, when I am on the home page and see a post that is outdated and not in use, then I will be able to click the delete button and that post will be deleted.
     * Task: Create function and UI button  
