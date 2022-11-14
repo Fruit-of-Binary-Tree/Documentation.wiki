@@ -70,8 +70,8 @@
     * Task: Create comment function
     * Task: Connect to database just like with the creating of posts
 
-* As a user, I want to be to do a google scholar search on the system so that I will be able to search for different papers that are listed within the google scholar.
-  * User-Acceptance Test: Given that I am logged into the system, when I search a certain author in the google scholar bar, then the results will come up of the search.
+* As a user, I want to be able to do a google scholar search on the system so that I will be able to search for different papers that are listed within  google scholar.
+  * User-Acceptance Test: Given that I am logged into the system, when I search in the google scholar bar, then the results will come up of the search.
     * Task: Get results from Search API to be displayed in the system
 
 # Sprint 4 User Stories 
@@ -85,11 +85,11 @@
   * User-Acceptance Test: Given that I am logged into the system, when I am on the home page and see all the posts, then I will be able to click on the heart icon to like a post and it will display the updated average liking.
     * Task: Update liking so that it gets stored to the database and calculates and displays the average
 
-* As a user, I want to be to get the bibtex of the post so that it will give me an overview of the references of the paper. 
+* As a user, I want to be able to get the bibtex of the post so that it will give me an overview of the references of the paper. 
   * User-Acceptance Test: Given that I am logged into the system, when I am on the home page and see all the posts, then I will be able to click button for the Bibtex in the header so the bibtex's are generated and displayed for the posts.
     * Task: Import Bibtex from Google scholar
 
-* As a user, I want to access google scholar results on the system and be able to comment on them so that it will give other users my opinion on how useful the paper it is
+* As a user, I want to access google scholar results on the system and be able to comment on them so that it will give other users my opinion on how useful the paper it is.
   * User-Acceptance Test: Given that I am logged into the system, when I am on the home page and click on the 'access google scholar' button, then I will be able to comment on a post. 
     * Task: Link the comments to a google scholar
 
