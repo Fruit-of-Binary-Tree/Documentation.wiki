@@ -60,10 +60,10 @@
     * Task: Create search function
     * Task: UI to create search page
 
-* As a user, I want to be able to rate a paper so that other users will be able to see how useful this paper is with respect to that category.
-  * User-Acceptance Test: Given that I am logged into the system, when I am on the home page with all the listed papers then I will be able to rate that paper out of a score of 5 by clicking on the specific star rating.
+* As a user, I want to be able to rate a paper so that other users will be able to see how useful this paper is.
+  * User-Acceptance Test: Given that I am logged into the system, when I am on the home page with all the listed papers then I will be able to rate that paper by clicking on the like button (heart icon).
     * Task: Create a rating function
-    * Task: Using icons in react use the star rating
+    * Task: Using icons in react use the rating
 
 * As a user, I want to be able to comment on a paper so that other users will be able to see my review and opinion on the paper.
   * User-Acceptance Test: Given that I am logged into the system, when I am on the home page with all the listed papers then I will be able to comment on the paper underneath and post the comment and the comment will be displayed.
