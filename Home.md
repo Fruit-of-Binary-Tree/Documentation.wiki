@@ -19,7 +19,7 @@ In creating the software system, react will be used as the framework which uses 
 
 Codecov will be used for the code coverage part of the project and circle ci, will be used for the continuous integration.
 
-GitHub will be used as the software configuration management software. There will be use of Taiga for a kanboard and tasks. The Kanboard on GitHub will also be used as our scrum task board which shows our product backlog and the tasks and features to be completed. 
+GitHub will be used as the software configuration management software. An issue tracker on GitHub will be used to keep track of any issues we approach and when it has solved. The Kanboard on GitHub will also be used as our scrum task board which shows our product backlog and the tasks and features to be completed. 
 
 # **Type of architectural styles used:**
 
