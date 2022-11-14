@@ -1,6 +1,6 @@
 # **What is a public peer review?**
 
-A public peer review allows a user to rate different papers and as well view the ratings on papers as well as commenting and view comments. Users will be able to see all of these comments and ratings and use them to get idea of how popular the paper is.
+A public peer review system enables a user to post reviews on research papers, books etc. A user will be able to create a post based on the paper with the certain categories (title, description, author etc.) that they think is an educational paper that will be of help to others. Other users may comment on these posts to post their opinion of useful the actual paper is and as well rate it. Having this kind pf system gives insights to users on useful a certain paper may be and the quality rating of the paper. The system will as well have an additional component of searching for a paper in the system and it gives all of the google scholar results.
 
 # **Team Members:**
 > Written in the form: Name Surname (Student Number) 
